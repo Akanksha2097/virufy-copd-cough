@@ -1,0 +1,3 @@
+label,recordings,unique_pcm,unique_stems,folders,minutes,min_s,q25_s,median_s,q75_s,max_s,header_overstates,same_channels,any_full_scale_sample,median_active_fraction
+COPD,221,221,217,78,29.01650208,0.86100000,6.20777083,7.19977083,9.02377083,36.37977083,190,84,21,0.28550075
+Healthy,632,632,632,211,76.28745417,3.81843750,6.17977083,6.91177083,7.71977083,29.91977083,632,261,33,0.25406083

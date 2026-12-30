@@ -1,0 +1,11 @@
+data/
+.venv/
+.env
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+*.rar
+*.wav
+
+reproduced/

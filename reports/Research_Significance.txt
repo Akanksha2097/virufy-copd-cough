@@ -1,0 +1,5 @@
+Could a cough recorded on a phone help a clinician decide who should receive spirometry sooner? For people with persistent respiratory symptoms and limited access to testing, even a modest improvement in referral decisions could matter. The challenge is to find out whether cough audio adds useful information beyond symptoms and smoking history.
+
+The Cough-COPD dataset shows how easily recording practices can influence that answer. Nearly all Healthy folders contained three clips, compared with about half of COPD folders. A model using collection details alone separated the labels more reliably than the acoustic model. That finding gives the next study a practical starting point. Ask every participant for the same number of coughs under the same recording protocol.
+
+A prospective study should include people with other causes of chronic cough and confirm COPD with post-bronchodilator spirometry. Researchers should compare referrals made with and without audio at independent clinics, track missed cases and unnecessary tests, and examine whether performance varies by device, age, sex, or smoking history.
