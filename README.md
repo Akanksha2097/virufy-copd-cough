@@ -86,4 +86,3 @@ Verify participant identity and diagnoses, standardize the recording protocol an
 
 **Background.** [Sun et al., Applied Intelligence 55, 487 (2025)](https://doi.org/10.1007/s10489-024-06028-2) describe the original smartphone dataset. [GOLD's Spirometry Quick Guide](https://goldcopd.org/spirometry-quick-guide/) provides the clinical reference for follow-up.
 
-**AI assistance.** OpenAI Codex assisted with the study design, wrote and executed the analysis and tests, and drafted the notebook, summary and significance statement. Reported values come from running the code on the supplied public dataset.
